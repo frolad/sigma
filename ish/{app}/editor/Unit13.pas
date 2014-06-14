@@ -243,22 +243,7 @@ var MyNrc :integer;
 //TSH --<
 
 
-// Old version
-{var MyNrc :integer;
-  begin
-     Series1.Clear;
-        for  MyNrc:=3 to strtoint(Form3.Edit1.Text) do
-        begin
-        Case MyNrc of
-      3:  Series1.AddXY(MyNrc,strtofloat(Edit3.Text));
-      4:  Series1.AddXY(MyNrc,strtofloat(Edit4.Text));
-      5:  Series1.AddXY(MyNrc,strtofloat(Edit5.Text));
-      6:  Series1.AddXY(MyNrc,strtofloat(Edit6.Text));
-      7:  Series1.AddXY(MyNrc,strtofloat(Edit7.Text));
-      8:  Series1.AddXY(MyNrc,strtofloat(Edit8.Text));
-      9:  Series1.AddXY(MyNrc,strtofloat(Edit9.Text));
-     10:  Series1.AddXY(MyNrc,strtofloat(Edit10.Text));
-            end;
+
 
             end;
  }
