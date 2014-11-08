@@ -35,7 +35,6 @@ type
           ORT11,ORT14      : MyReal;
           ORT15,ORT16,ORT17: MyReal;
           ORT18,ORT21      : MyReal;
-
      End;
 //--------------------------------------
      TMain_Settings = Record
